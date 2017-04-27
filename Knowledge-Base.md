@@ -1,4 +1,4 @@
-  [[SAPI]]
+  -SAPI
   
   [[BRIDGE SERVER]] 
   
